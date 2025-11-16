@@ -1,0 +1,6 @@
+requests
+pandas
+openpyxl
+jieba
+wordcloud
+matplotlib
